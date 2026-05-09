@@ -1,0 +1,15 @@
+agents:
+  analyzer:
+    model: gpt-4-turbo
+  domain:
+    debate_rounds: 3
+  validator:
+    model: gpt-3.5-turbo
+  migration:
+    use_constraint_decoding: true
+  qa:
+    test_timeout_seconds: 300
+long_context:
+  chunk_size: 8000
+message_queue:
+  type: in_memory
